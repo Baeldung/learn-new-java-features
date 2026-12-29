@@ -2,21 +2,21 @@ package com.baeldung.lnj.domain.model;
 
 import java.util.Objects;
 
-public class Task {
+public final class Task {
     
-    private String code;
-    private String name;
+    private final String code;
+    private final String name;
 
     public Task(String code, String name) {
         this.code = code;
         this.name = name;
     }
     
-    public String code() {
+    public String getCode() {
         return code;
     }
 
-    public String name() {
+    public String getName() {
         return name;
     }
 
