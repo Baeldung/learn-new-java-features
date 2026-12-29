@@ -43,7 +43,7 @@ class NewJavaFeaturesUnitTest {
     }
 
     @Test
-    @Timeout(10)
+    @Timeout(value = 10, threadMode = Timeout.ThreadMode.SEPARATE_THREAD)
     void whenUsingVirtualThreadExecutor_thenFastTaskIsNotBlockedByManySlowTasks() throws Exception {
     
         int taskCount = 100_000;

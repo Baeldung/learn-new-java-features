@@ -23,7 +23,7 @@ class NewJavaFeaturesUnitTest {
         } else if (obj instanceof String) {
             String s = (String) obj;
             if (s.length() > 5) {           // Additional guarded condition
-                return "length higher then 5: " + s;
+                return "length higher than 5: " + s;
             }
             return s;
         } else {
